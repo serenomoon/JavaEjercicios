@@ -70,6 +70,52 @@ public class Ejercicios {
         System.out.println("Recargo combustible");
         co1.recargarCombustible(30);
         System.out.println(co1.getCombustibleRestante());
+        
+        
+        /*
+        5. Clase CuentaBancaria:
+            o Define una clase CuentaBancaria con atributos saldo, titular, y numeroDeCuenta.
+            o Implementa métodos para depositar y retirar dinero, asegurándote de que no se permita retirar
+            más de lo que hay en el saldo.
+            o Crea un método para consultar el saldo actual de la cuenta.
+        */
+        CuentaBancaria cb = new CuentaBancaria(10.30, "Mario", 123456);
+        
+        System.out.println("Su saldo es de $" + cb.consultarSaldo());
+        cb.depositarDinero(30.50);
+        System.out.println("Su saldo es de $" + cb.consultarSaldo());
+        cb.retirarDinero(20.50);
+        System.out.println("Su saldo es de $" + cb.consultarSaldo());
+        
+        
+        /*
+        6. Clase Libro:
+            o Diseña una clase Libro con atributos titulo, autor, numeroDePaginas, y paginaActual.
+            o Implementa métodos para avanzar y retroceder páginas.
+            o Crea un método que indique si el lector ha terminado de leer el libro.
+        */
+        
+        Libro lib = new Libro("Cementerio de Animales", "Stephen Kink", 3, 0);
+        
+        System.out.println("Pagina actual: " + lib.verPaginaActual());
+        lib.avanzarPagina();
+        if(lib.verLibroTerminado()){System.out.println("Se termino el libro");}
+        System.out.println("Pagina actual: " + lib.verPaginaActual());
+        lib.retrocederPagina();
+        System.out.println("Pagina actual: " + lib.verPaginaActual());
+        lib.avanzarPagina();
+        lib.avanzarPagina();
+        lib.avanzarPagina();
+        System.out.println("Pagina actual: " + lib.verPaginaActual());
+        if(lib.verLibroTerminado()){System.out.println("Se termino el libro");}
+        
+        
+        /*
+        7. Clase Termómetro:
+            o Crea una clase Termómetro con un atributo temperatura de tipo double.
+            o Escribe métodos para convertir la temperatura de grados Celsius a Fahrenheit y viceversa.
+            o Implementa un método que permita aumentar o disminuir la temperatura en un valor dado.
+        */
 }
     
 }
