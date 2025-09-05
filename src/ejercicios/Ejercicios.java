@@ -1,7 +1,5 @@
 package ejercicios;
 
-import rectangulo122.Rectangulo;
-
 public class Ejercicios {
     public static void main(String[] args) {
         

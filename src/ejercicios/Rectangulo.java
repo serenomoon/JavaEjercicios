@@ -1,5 +1,5 @@
 
-package rectangulo122;
+package ejercicios;
 
 public class Rectangulo {
     private double ancho;
